@@ -61,3 +61,12 @@ Aspiring Data Analyst | Power BI | SQL | Data Visualization
 ---
 
 ⭐ If you find this project useful, feel free to star the repository!
+
+power-bi
+data-analytics
+business-intelligence
+dashboard
+data-visualization
+dax
+analytics-project
+sales-analysis
